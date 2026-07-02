@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* 修正 example.html 問題1：固定 1200px 寬度改為 max-width，具響應式 */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 12px;
+  }
+}
